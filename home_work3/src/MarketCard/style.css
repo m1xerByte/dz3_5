@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+
+h1 {
+    text-align: center;
+}
+.btm {
+    width: 100px;
+    height: 40px;
+}
+
+.card-img {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.バスケット {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
